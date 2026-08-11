@@ -1,4 +1,4 @@
-### Olá! Eu sou Lucas Marques🖐️
+### Dev Lucas Marques aqui!
 👨‍🎓Sitemas De Informação<BR/>
 💻Desenvolvedor <BR/>
 🤖Back-End <BR/>
