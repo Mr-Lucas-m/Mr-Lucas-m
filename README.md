@@ -5,8 +5,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/lucas_kamishiro/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/" title="LinkedIn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
+      <img alt="LinkedIn" width="40" src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+    </picture>
+  </a>
 </p>
 
 ---
