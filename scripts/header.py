@@ -59,10 +59,8 @@ def build(c):
     <clipPath id="type"><rect x="{role_x}" y="{role_y - 22}" width="0" height="32">
       <animate attributeName="width" values="{widths}" calcMode="discrete" dur="1.6s" begin="0.6s" fill="freeze"/>
     </rect></clipPath>
-    <clipPath id="card"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14"/></clipPath>
   </defs>
   <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{c['bg']}" stroke="{c['border']}"/>
-  <rect x="1" y="1" width="6" height="{H - 2}" fill="url(#g)" clip-path="url(#card)"/>
 
   <text x="40" y="66" font-family="{MONO}" font-size="15"><tspan fill="{c['prompt']}">~ $</tspan><tspan fill="{c['muted']}"> {PROMPT}</tspan></text>
   <text x="38" y="128" font-family="{SANS}" font-size="64" font-weight="800" letter-spacing="-1.5" fill="url(#g)">{escape(NAME)}</text>
