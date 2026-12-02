@@ -1,8 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-light.svg" />
-  <img alt="Lucas Dev, Desenvolvedor Back-End" width="100%" src="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-light.svg" />
+    <img alt="Lucas Dev, Desenvolvedor Back-End" width="100%" src="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
+  </picture>
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/lucas-marques-69544428a/">
