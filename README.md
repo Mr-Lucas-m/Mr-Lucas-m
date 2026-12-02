@@ -22,7 +22,7 @@
 
 <p align="center">
   <img align="top" width="49%" alt="Estatísticas gerais" src="metrics.general.svg" />
-  <img align="top" width="49%" alt="Conquistas" src="metrics.achievements.svg" />
+  <img align="top" width="49%" alt="Atividade" src="metrics.activity.svg" />
 </p>
 
 ### 💻 Tecnologias que utilizo

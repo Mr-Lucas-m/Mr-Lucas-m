@@ -28,14 +28,13 @@ jobs:
           plugin_languages_limit: 6
           plugin_languages_ignored: html, css
 
-      - name: 🦑 Conquistas
+      - name: 🦑 Atividade
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
         with:
-          filename: metrics.achievements.svg
+          filename: metrics.activity.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          base: ""
+          base: activity, community, repositories
           config_timezone: America/Belem
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: B
+          config_order: base.activity, base.community, base.repositories, lines
+          plugin_lines: yes
