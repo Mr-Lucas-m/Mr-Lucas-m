@@ -29,9 +29,9 @@
 
 <a href="https://skillicons.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,mysql,vscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,html,css,mysql,vscode&theme=light" />
-    <img alt="Python, TypeScript, JavaScript, HTML, CSS, MySQL e VS Code" src="https://skillicons.dev/icons?i=py,ts,js,html,css,mysql,vscode&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=light" />
+    <img alt="Python, TypeScript, JavaScript, HTML, CSS, MySQL e VS Code" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=dark" />
   </picture>
 </a>
 
