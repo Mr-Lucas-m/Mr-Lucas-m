@@ -1,0 +1,41 @@
+# Gera os cards do perfil com https://github.com/lowlighter/metrics
+name: Metrics
+on:
+  # Todo dia às 06:00 de Belém (09:00 UTC)
+  schedule: [{cron: "0 9 * * *"}]
+  # Permite rodar manualmente pela aba Actions
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+
+      - name: 🦑 Geral
+        if: ${{ success() || failure() }}
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.general.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header
+          config_timezone: America/Belem
+          config_order: base.header, isocalendar, languages
+          plugin_isocalendar: yes
+          plugin_languages: yes
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_details: percentage
+          plugin_languages_limit: 6
+          plugin_languages_ignored: html, css
+
+      - name: 🦑 Conquistas
+        if: ${{ success() || failure() }}
+        uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.achievements.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          config_timezone: America/Belem
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: B
