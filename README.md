@@ -27,12 +27,10 @@
 
 ### Tecnologias que utilizo
 
-<a href="https://skillicons.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=light" />
-    <img alt="Python, TypeScript, JavaScript, HTML, CSS, MySQL e VS Code" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Chtml%2Ccss%2Cmysql%2Cvscode&theme=dark" />
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/tech-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/tech-light.svg" />
+  <img alt="Python, TypeScript, JavaScript, HTML, CSS, MySQL, PostgreSQL, SQL Server, VS Code, DBeaver e Claude Code" src="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/tech-dark.svg" />
+</picture>
 
 <sub>Cards gerados com <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>, atualizados todo dia.</sub>
