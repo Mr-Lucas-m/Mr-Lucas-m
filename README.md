@@ -7,13 +7,13 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/">
+  <a href="https://www.linkedin.com/in/lucas-marques-dev-back-end">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
       <img alt="LinkedIn" width="28" align="absmiddle" src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
     </picture></a>&nbsp;
-  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/">Conecte-se no LinkedIn</a>
+  <a href="https://www.linkedin.com/in/lucas-marques-dev-back-end">Conecte-se no LinkedIn</a>
 </p>
 
 ### Sobre mim
