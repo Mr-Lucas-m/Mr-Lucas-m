@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
 
-      - name: 🦑 Geral
+      - name: Geral
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
         with:
@@ -28,7 +28,7 @@ jobs:
           plugin_languages_limit: 6
           plugin_languages_ignored: html, css
 
-      - name: 🦑 Atividade
+      - name: Atividade
         if: ${{ success() || failure() }}
         uses: lowlighter/metrics@latest
         with:
