@@ -1,20 +1,18 @@
-<h1 align="center">Lucas Marques</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-light.svg" />
+  <img alt="Lucas Dev, Desenvolvedor Back-End" width="100%" src="https://raw.githubusercontent.com/Mr-Lucas-m/Mr-Lucas-m/main/assets/header-dark.svg" />
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=3670A0&center=true&vCenter=true&width=500&lines=Desenvolvedor+Back-End;Python+%2B+MySQL;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o" alt="Desenvolvedor Back-End" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/" title="LinkedIn">
+<p>
+  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linkedin&theme=dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light" />
-      <img alt="LinkedIn" width="40" src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
-    </picture>
-  </a>
+      <img alt="LinkedIn" width="28" align="absmiddle" src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
+    </picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/lucas-marques-69544428a/">Conecte-se no LinkedIn</a>
 </p>
-
----
 
 ### Sobre mim
 
